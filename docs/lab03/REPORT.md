@@ -2,12 +2,10 @@
 
 - **Topic:** Applied Calculations, Expressions, and Operators
 - **Author:** Ilyas Derfoufi
-- **Group:** [Add your group]
+- **Group:** [КН-925і.е]
 - **Assignment:** Variant 10 — Trajectory
 - **Repository:** [https://github.com/iliyasderfoufi-pixel/derfoufi-khpi-oop-java-1](https://github.com/iliyasderfoufi-pixel/derfoufi-khpi-oop-java-1)
 - **Branch:** `lab03`
-- **Pull request:** [Add your Pull Request URL]
-
 ## 1. Purpose
 
 The purpose of this laboratory work is to implement an applied calculation in Java, decompose formulas into intermediate expressions, use mathematical functions, and verify the results with test datasets.
